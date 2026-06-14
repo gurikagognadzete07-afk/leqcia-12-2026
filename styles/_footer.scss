@@ -1,0 +1,44 @@
+// _footer.scss
+@use 'variables' as v;
+
+footer {
+    width: 1440px;
+    height: 201px;
+    background-color: v.$bg-footer;
+    margin-top: 36px;
+    padding: 59px 138px 44px 137px;
+    display: flex;
+
+    // Nesting all footer children
+    .ftext {
+        width: 33px;
+        height: 14px;
+        color: v.$text-footer;
+        font-family: v.$font-main;
+        font-weight: 700;
+        font-size: 12px;
+        margin-bottom: 14px;
+    }
+
+    .column {
+        height: 201px;
+        margin-right: 118px;
+    }
+
+    h5 {
+        width: 249px;
+        height: 14px;
+        font-family: v.$font-main;
+        font-weight: 400;
+        font-size: 12px;
+        margin-left: 112px;
+        color: v.$text-white;
+    }
+
+    #geolab {
+        width: 38px;
+        height: 40px;
+        margin-left: 416px;
+        margin-top: 18px;
+    }
+}

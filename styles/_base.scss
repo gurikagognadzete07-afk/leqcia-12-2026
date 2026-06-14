@@ -1,0 +1,18 @@
+// _base.scss
+@use 'variables' as v;
+
+body {
+    background-color: v.$bg-body;
+}
+
+// Layout containers
+.cont-1 {
+    width: 1220px;
+    margin-left: 140px;
+}
+
+#cont-2 {
+    width: 1165px;
+    margin-left: 140px;
+    height: 1050px;
+}

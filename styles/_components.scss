@@ -1,0 +1,67 @@
+// _components.scss
+@use 'variables' as v;
+
+// Card Component
+.card {
+    width: 362px;
+    height: 357px;
+    background-color: v.$bg-white;
+    border-radius: 5px;
+    display: inline-block;
+    margin-right: 40px;
+    position: relative;
+
+    // Nesting the immediate children
+    > h6 {
+        position: absolute;
+        top: 32px;
+        left: 41px;
+        font-size: 20px;
+        font-weight: 700;
+        font-family: v.$font-main;
+        color: v.$text-white;
+    }
+
+    > img {
+        width: 362px;
+        height: 186px;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+    }
+}
+
+// Texts Component
+.texts {
+    padding-top: 68px;
+    padding-left: 37px;
+    color: v.$text-gray;
+    font-family: v.$font-main;
+    font-size: 10px;
+    font-weight: 700;
+
+    > p {
+        margin-bottom: 14px;
+    }
+
+    img {
+        width: 16px;
+        height: 16px;
+        margin-right: 16px;
+    }
+}
+
+// Media / Pics Components
+.pics {
+    width: 758px;
+    height: 430px;
+    position: relative;
+    border-radius: 5px;
+    margin-top: 42px;
+}
+
+.pics2 {
+    width: 362px;
+    height: 212px;
+    border-radius: 5px;
+    position: relative;
+}
